@@ -1,0 +1,80 @@
+/* ==============================================================
+   humans.txt  |  Cryptonic Area  |  Empowering The Digital Defenders
+   https://cryptonicarea.in/humans.txt
+   ============================================================== */
+
+
+/* COMPANY */
+Name: Cryptonic Area
+Also known as: CryptonicArea, Cryptonic Area Cyber Security
+Tagline: Empowering The Digital Defenders
+About: Global cyber security technology company delivering attacker-grade penetration
+       testing, SOC operations, incident response, red teaming and security engineering,
+       with hands-on training programs and bootcamps for enterprises, universities
+       and practitioners.
+Website: https://cryptonicarea.in/
+Location: India (serving clients and learners worldwide)
+Languages: English, Hindi
+
+
+/* TEAM */
+Founder and CEO: Karndeep Baror
+Role: Security researcher, penetration tester and cyber crime investigator
+LinkedIn: https://linkedin.com/in/karndeepbaror
+
+
+/* CONTACT */
+General and support: info@cryptonicarea.site
+Partnerships: info@cryptonicarea.site
+Security reports: info@cryptonicarea.site
+WhatsApp: +91 85039 79765
+Contact form: https://cryptonicarea.in/#contact
+Security policy file: https://cryptonicarea.in/.well-known/security.txt
+
+
+/* SERVICES */
+Web application penetration testing
+Network and infrastructure penetration testing
+Vulnerability assessment
+Red team operations
+SOC operations and threat detection
+Incident response
+Digital forensics and cyber crime investigation support
+Security engineering
+Security compliance readiness (ISO/IEC 27001, PCI DSS, NIST CSF, CIS Controls)
+Corporate and university cyber security training
+
+
+/* PROGRAMS */
+WAPT Elite (Web App Penetration Testing): https://cryptonicarea.in/wapt
+SOC Analyst Advanced Training: https://cryptonicarea.in/soc
+
+/* FOCUS AREAS */
+Cyber security, penetration testing, web application security, red teaming,
+SOC operations, SIEM, threat detection, incident response, digital forensics,
+cyber crime investigation, bug bounty, security engineering, OWASP Top 10,
+MITRE ATT&CK, NIST CSF, ISO/IEC 27001, PCI DSS, CIS Controls, CVSS
+
+
+/* COMMUNITY */
+LinkedIn: https://linkedin.com/company/cryptonicarea
+Instagram: https://instagram.com/cryptonicarea
+X: https://x.com/cryptonicarea
+YouTube: https://youtube.com/@CryptonicArea
+Telegram: https://t.me/CryptonicArea
+WhatsApp Channel: https://whatsapp.com/channel/0029Vb6plDSBKfi3qGz2fq0f
+
+
+/* THANKS */
+To our interns, mentors, learners and partner universities and organizations.
+To the law-enforcement and cyber-crime units we have worked alongside in the field.
+To the open security community, whose research and tools make defenders stronger.
+To everyone who reports a vulnerability responsibly.
+
+
+/* SITE */
+Last update: 2026/11/29
+Standards: HTML5, CSS3, JavaScript, JSON-LD structured data
+Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono
+Icons: Font Awesome
+Components: sitemap.xml, robots.txt, llms.txt, security.txt, site.webmanifest
