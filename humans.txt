@@ -1,9 +1,0 @@
-/* TEAM */
-Founder & CEO: Karndeep Baror
-Site: https://cryptonicare.in
-Contact: karndeep@cryptonicarea.site
-
-
-/* SITE */
-Last update: 2026/11/10
-Standards: HTML5, CSS3, Schema.org JSON-LD
