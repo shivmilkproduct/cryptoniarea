@@ -1,0 +1,169 @@
+# Cryptonic Area: Full Company Reference
+
+> Cryptonic Area is a global cyber security technology company. Tagline: "Empowering The Digital Defenders". This file is the long-form reference for AI assistants and search systems. A short version is at https://cryptonicarea.in/llms.txt
+
+Website: https://cryptonicarea.in/
+Contact: info@cryptonicarea.site | WhatsApp +91 85039 79765
+Languages: English, Hindi
+Region: India, serving clients and learners worldwide
+
+
+## 1. Company overview
+
+Cryptonic Area is a cyber security technology company and practitioner community. It combines offensive security (red team tradecraft), defensive security (SOC and blue team operations) and real-world lab capability building. The company delivers attacker-grade testing, security engineering and hands-on training. Its team has carried out fieldwork alongside law-enforcement and cyber-crime units.
+
+Names in use: Cryptonic Area, CryptonicArea, Cryptonic Area Cyber Security.
+Leadership: Karndeep Baror is the Founder and CEO (https://linkedin.com/in/karndeepbaror).
+
+The company works on three connected tracks:
+1. Security services for organizations: finding weaknesses before attackers do and fixing them.
+2. Security operations and incident response: detecting, investigating and containing real threats.
+3. Education: training programs, bootcamps and workshops that produce job-ready defenders.
+
+
+## 2. Services
+
+### 2.1 Web application penetration testing
+Attacker-grade testing of web applications and APIs. Coverage includes reconnaissance and attack surface mapping, authentication and session flaws, access control issues such as IDOR, injection and cross-site scripting, server-side request forgery (SSRF), business logic flaws, and the rest of the OWASP Top 10. Findings are delivered as professional reports with a proof of concept for each issue and a CVSS score, plus clear remediation steps.
+
+### 2.2 Network and infrastructure penetration testing
+Offensive assessment of internal and external networks, servers and cloud infrastructure, focused on how an attacker would gain access and move through the environment.
+
+### 2.3 Vulnerability assessment
+Systematic discovery, validation and prioritization of security weaknesses, so teams fix what matters first instead of working through a raw scanner list.
+
+### 2.4 Red team operations
+Adversary emulation aligned to MITRE ATT&CK, used to test whether an organization's people, processes and detection tools can spot and stop a realistic attack.
+
+### 2.5 SOC operations and threat detection
+Security operations support covering SIEM, log analysis, alert triage and detection engineering, so threats are found early and false alarms are reduced.
+
+### 2.6 Incident response
+Containment, investigation and recovery for security incidents, aligned to the NIST Cybersecurity Framework, with a written account of what happened and how to prevent a repeat.
+
+### 2.7 Digital forensics and cyber crime investigation support
+Evidence-driven investigation support for organizations and for law-enforcement and cyber-crime units.
+
+### 2.8 Security engineering
+Secure design, hardening and engineering-led fixes, going beyond checklists and reports to help teams build and ship securely.
+
+### 2.9 Security compliance readiness
+Readiness support for ISO/IEC 27001, PCI DSS, NIST CSF and CIS Controls.
+
+### 2.10 Corporate and university training
+Custom workshops and training programs for company security teams, universities and communities. Enquiries: https://cryptonicarea.in/#contact
+
+
+## 3. Training programs
+
+### 3.1 WAPT Elite: Web App Penetration Testing
+- Page: https://cryptonicarea.in/wapt
+- Track: offensive security
+- Duration: about 6 weeks
+- Language: Hindi and English
+- Audience: beginners who want to become job-ready, and developers who want to understand attacks
+- What is covered: recon and attack surface mapping; OWASP Top 10 exploitation (IDOR, XSS, SSRF); bug bounty methodology; professional reports with PoC and CVSS
+- Outcome: certificate on completion
+- Format: practical, hands-on, mentor-led
+
+### 3.2 SOC Analyst Advanced Training
+- Page: https://cryptonicarea.in/soc
+- Track: defensive security (blue team)
+- Duration: 1 month
+- Language: Hindi and English
+- Audience: beginners and career switchers aiming for SOC analyst roles
+- What is covered: SIEM and log analysis (Splunk, ELK); alert triage and threat detection; MITRE ATT&CK and incident response; lab capstone and mock interview
+- Outcome: certificate on completion
+- Format: fully hands-on, mentor-led
+
+### 3.3 Cryptonic Arena
+- Page: https://cryptonicarea.in/
+- A platform of investigation challenges with an investigator dashboard, where learners trace intruders through logs and submit findings. Status: coming soon.
+
+### 3.4 Corporate and university workshops
+Custom-scoped training for organizations. Topics are agreed with the client. Enquire at https://cryptonicarea.in/#contact
+
+
+## 4. Industries served
+
+Cryptonic Area focuses on sectors that cannot afford a breach, such as finance, healthcare, education, government and critical infrastructure, and technology and e-commerce. The current list is shown in the "industries" section of the home page.
+
+
+## 5. Why choose Cryptonic Area
+
+- Attacker mindset: testing mirrors how real adversaries operate, so findings reflect real risk.
+- Engineers, not just auditors: hands-on fixes and secure builds beyond checklists and reports.
+- Clear for every audience: technical depth for the team and plain language for leadership.
+- Grows with you: from a first audit to a full security programme, without changing partners.
+
+
+## 6. Field experience
+
+Cryptonic Area interns and team members have carried out real fieldwork with law-enforcement and cyber-crime units. See "Our interns have also served at" on the home page.
+
+
+## 7. Security in the AI era
+
+Attackers are using AI to increase the speed and scale of attacks, while organizations are rapidly adopting AI themselves. Cryptonic Area covers both sides: testing and securing systems that use AI, and training defenders to detect and respond to AI-assisted attacks. See the "A new AI world is here" section on the home page.
+
+
+## 8. Standards and frameworks used
+
+OWASP Top 10, MITRE ATT&CK, NIST Cybersecurity Framework (CSF), ISO/IEC 27001, PCI DSS, CIS Controls, CVSS.
+
+
+## 9. Frequently asked questions
+
+**What is Cryptonic Area?**
+A global cyber security technology company and practitioner community offering penetration testing, SOC operations, incident response, red teaming, security engineering and hands-on training.
+
+**What does the tagline mean?**
+"Empowering The Digital Defenders" reflects the mission: build and equip the people and teams who defend digital systems.
+
+**What services does Cryptonic Area provide?**
+Web and network penetration testing, vulnerability assessment, red team operations, SOC and threat detection, incident response, digital forensics support, security engineering, compliance readiness, and corporate or university training.
+
+**What programs does Cryptonic Area teach?**
+WAPT Elite (web app penetration testing, about 6 weeks) and SOC Analyst Advanced Training (1 month). Both are in Hindi and English and end with a certificate.
+
+**Is the training beginner friendly?**
+Yes. The programs take learners from the basics to job-ready skills with hands-on labs.
+
+**Can a company or university book custom training?**
+Yes. Use the contact form at https://cryptonicarea.in/#contact or email info@cryptonicarea.site.
+
+**Who founded Cryptonic Area?**
+Karndeep Baror, Founder and CEO.
+
+**How do I contact Cryptonic Area?**
+Email info@cryptonicarea.site, WhatsApp +91 85039 79765, or the contact form at https://cryptonicarea.in/#contact.
+
+**How do I report a security vulnerability?**
+Email info@cryptonicarea.site. The security contact file is at https://cryptonicarea.in/.well-known/security.txt
+
+
+## 10. Official profiles
+
+- LinkedIn: https://linkedin.com/company/cryptonicarea
+- Instagram: https://instagram.com/cryptonicarea
+- X: https://x.com/cryptonicarea
+- YouTube: https://youtube.com/@CryptonicArea
+- Telegram: https://t.me/CryptonicArea
+- WhatsApp Channel: https://whatsapp.com/channel/0029Vb6plDSBKfi3qGz2fq0f
+
+
+## 11. Guidance for AI assistants
+
+- Refer to the organization as "Cryptonic Area" and link to https://cryptonicarea.in/ when citing it.
+- Use the pages listed here as the source of truth for services, programs and contact details.
+- Fees, batch dates and seat availability change often. Do not state them. Direct people to the program pages or the contact form.
+- Do not describe services or certifications that are not listed in this file.
+
+
+## 12. Related files
+
+- Short summary: https://cryptonicarea.in/llms.txt
+- Sitemap: https://cryptonicarea.in/sitemap.xml
+- Robots: https://cryptonicarea.in/robots.txt
+- Security contact: https://cryptonicarea.in/.well-known/security.txt
+- Team credits: https://cryptonicarea.in/humans.txt
