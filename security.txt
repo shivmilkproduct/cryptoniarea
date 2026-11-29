@@ -1,0 +1,8 @@
+# Security contact for Cryptonic Area (RFC 9116)
+# https://cryptonicarea.in/.well-known/security.txt
+
+Contact: mailto:info@cryptonicarea.site
+Contact: https://wa.me/918503979765
+Expires: 2027-11-29T23:59:59.000Z
+Preferred-Languages: en, hi
+Canonical: https://cryptonicarea.in/.well-known/security.txt
