@@ -1,0 +1,13 @@
+{
+  "name": "cryptonic-enquiry-api",
+  "version": "1.0.0",
+  "description": "Enquiry API for Cryptonic Area: receives training and security-service enquiries and forwards them to a Telegram bot.",
+  "main": "server.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
