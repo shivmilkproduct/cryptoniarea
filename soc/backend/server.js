@@ -22,7 +22,7 @@ app.use((req, res, next) => {
 
 // ---------- security: CORS (only your website may call this API) ----------
 const ALLOWED = (process.env.ALLOWED_ORIGINS ||
-  "https://cryptonicarea.in,https://www.cryptonicarea.in")
+  "https://cryptonicarea.in,https://www.cryptonicarea.in,https://cryptonicarea.site,https://www.cryptonicarea.site")
   .split(",")
   .map((o) => o.trim())
   .filter(Boolean);
@@ -32,6 +32,7 @@ app.use(
     origin(origin, cb) {
       // allow your website; also allow no-origin requests (health checks, curl)
       if (!origin || ALLOWED.includes(origin)) return cb(null, true);
+      console.warn("CORS blocked origin:", origin, "- add it to ALLOWED_ORIGINS on Render");
       cb(null, false);
     },
     methods: ["GET", "POST", "OPTIONS"],
@@ -168,7 +169,7 @@ app.post("/api/enroll", limiter("enroll", 5, 10 * 60 * 1000), async (req, res) =
 
     if (!BOT_TOKEN || !CHAT_ID) {
       console.error("BOT_TOKEN or CHAT_ID is not set");
-      return res.status(500).json({ ok: false, success: false, error: "Server is not configured" });
+      return res.status(500).json({ ok: false, success: false, error: "Server is not configured", detail: "config" });
     }
 
     // A retry of an already delivered request: report success, do not send again
@@ -228,7 +229,7 @@ app.post("/api/enroll", limiter("enroll", 5, 10 * 60 * 1000), async (req, res) =
     if (!data || !data.ok) {
       // details stay in your server logs only, never sent to the visitor
       console.error("Telegram API error:", data);
-      return res.status(502).json({ ok: false, success: false, error: "Could not deliver the request" });
+      return res.status(502).json({ ok: false, success: false, error: "Could not deliver the request", detail: "telegram " + (data && data.error_code ? data.error_code : "no-response") });
     }
 
     seenTxn.set(transactionId, Date.now());
@@ -254,3 +255,4 @@ app.use((err, req, res, next) => {
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+          
