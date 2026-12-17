@@ -1,0 +1,14 @@
+{
+  "name": "cryptonic-area-backend",
+  "version": "1.0.0",
+  "description": "Sends website enquiries to a Telegram bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
