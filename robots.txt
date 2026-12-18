@@ -47,6 +47,8 @@ Allow: /
 Allow: /about
 Allow: /privacy-policy/
 Allow: /terms-conditions/
+Allow: /careers/
+Allow: /events/
 Disallow: /api/
 Disallow: /admin/
 Disallow: /dashboard/
